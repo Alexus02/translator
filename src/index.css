@@ -1,0 +1,26 @@
+:root{
+  --black:#040711;
+--dark-ash:#121826CC;
+--light-ash:#394150;
+--ash:#4D5562;
+--gray:#212936CC;
+--blue:#263FA9;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+
+}
+body{
+  background-image: url("./assets/hero_img.jpg");
+  background-size: 100% 350px;
+  background-color: var(--black);
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 440px){
+  body{
+    background-size: 100% 250px;
+  }
+  
+}

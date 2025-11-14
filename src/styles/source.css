@@ -1,0 +1,121 @@
+.source{
+    width: 500px;
+    height: 300px;
+    background-color: var(--gray);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+    border:solid 1px var(--light-ash)
+}
+input[type="radio"]{
+    display: none;
+    width: 0;
+    position:absolute ;
+}
+input[type="radio"]:checked+label{
+   
+    border-radius: 5px;
+    background-color: var(--light-ash);
+    color: white;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    height: 40px;
+}
+input[type="radio"]+label:hover{
+    cursor: pointer;
+}
+.languages{
+    width: 100%;
+    height: 50px;
+    border-bottom: solid 1px var(--light-ash);
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    align-items: center;
+    color: white;
+}
+.languages>*{
+    height: 40px;
+    display: flex;
+    align-items: center;
+     padding: 5px 10px;
+}
+
+input[type="radio"]+label{
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    height: 40px;
+
+}
+textarea{
+    width: 100%;
+    height: 160px;
+    margin-top: 5px;
+background: none;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    color: white;
+    font-size: 14px;
+    resize: none;
+    outline: none;
+}
+textarea::placeholder{
+    color: var(--white);
+    font-size: 16px;
+}
+.actions{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+.action-button{
+    background:none;
+    border: solid 1px var(--light-ash);
+    color: white;
+height: 30px;
+width: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.actions>div{
+    display:flex;
+    gap: 10px;
+}
+button[type="submit"]{
+    background-color: var(--blue);
+    border: none;
+    width: 130px;
+    border-radius: 10px;
+    height: 35px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    padding-left: 10px;
+}
+
+@media screen and (max-width: 440px){
+    .source{
+        width: 95%;
+        height: auto;
+    }
+    .languages{
+        flex-direction: row;
+        height: auto;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+}
