@@ -1,7 +1,7 @@
 import "../styles/source.css"
 import audio from "../assets/sound_max_fill.svg"
 import copy from "../assets/Copy.svg"
-import translate from "../assets/sort_alfa.svg"
+import translate from "../assets/Sort_alfa.svg"
 import { useContext,useState } from "react"
 import { UserContext } from "../App"
 import { useTextToSpeech } from "../hooks/useTextToSpeech"
